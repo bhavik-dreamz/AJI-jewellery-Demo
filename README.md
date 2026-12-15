@@ -15,8 +15,8 @@ Use original proposal/BRD numbering. Shared functionality must be estimated once
 | 3 | Content, policy and contact pages | Detailed |
 | 4 | Ring builder | Detailed |
 | 5 | Diamond search and compatibility | Detailed |
-| 6 | Custom-order workflow | Detailed |
-| 7 | Inventory and staff workflow | Awaiting details |
+| 6 | [Custom-order workflow](docs/modules/06-custom-orders.md) | Detailed |
+| 7 | [Inventory and staff workflow](docs/modules/07-inventory.md) | Detailed |
 | 8 | Automatic metal-price feed and pricing | Awaiting details |
 | 9 | Supplier sync and ordering | Awaiting details |
 | 10 | Cart, checkout, payments and fulfilment | Awaiting details |
