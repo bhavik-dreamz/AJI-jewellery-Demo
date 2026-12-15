@@ -20,7 +20,7 @@ Use original proposal/BRD numbering. Shared functionality must be estimated once
 | 8 | [Automatic metal-price feed and pricing](docs/modules/08-metal-pricing.md) | Detailed |
 | 9 | [Supplier sync and ordering](docs/modules/09-supplier-sync.md) | Detailed |
 | 10 | [Cart, checkout, payments and fulfilment](docs/modules/10-checkout.md) | Detailed |
-| 11 | Customer follow-up and social selling | Awaiting details |
+| 11 | [Customer accounts, follow-up and social selling](docs/modules/11-customer-followup.md) | Detailed |
 | 12 | Try-at-home kit | Optional; awaiting details |
 | 13 | Admin, staff roles, promotions and reports | Awaiting details |
 | 14 | Hosting, monitoring and support | Awaiting details |
