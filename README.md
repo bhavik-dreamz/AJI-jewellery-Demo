@@ -2,6 +2,10 @@
 
 Status: planning; no application implementation or deployment yet.
 
+## Active initial demo scope
+
+**[Standalone Interactive Ring Builder Demo](docs/RING-BUILDER-DEMO.md)** is the controlling scope for the client demonstration. Use plain HTML, CSS, JavaScript, synthetic JSON fixtures and browser localStorage only. Include customer ring selection, independently configurable main/secondary stone positions, admin editing of product-specific dimensions and metal prices, compatibility filtering and cart preview. No Medusa, Next.js, database, backend, authentication, homepage, checkout or real integrations. Preliminary estimate: 22 hours. The broader architecture and phases below are retained for future production reference, not demo implementation. No application code implemented yet.
+
 ## Goal
 Build a functional mock-first Medusa v2 and Next.js jewellery storefront, ring builder and custom-order workflow. Use PostgreSQL, TypeScript, Tailwind, Medusa Admin, a pnpm workspace, Docker Compose and automated tests. Verify compatible versions before scaffolding. Use synthetic supplier data, private sample files, simulated payments and local email previews. No live supplier orders or payments. Replace provider adapters after actual API contracts and credentials are available; do not claim synthetic fit rules are bench-approved.
 
