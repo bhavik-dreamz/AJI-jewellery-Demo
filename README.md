@@ -21,8 +21,8 @@ Use original proposal/BRD numbering. Shared functionality must be estimated once
 | 9 | [Supplier sync and ordering](docs/modules/09-supplier-sync.md) | Detailed |
 | 10 | [Cart, checkout, payments and fulfilment](docs/modules/10-checkout.md) | Detailed |
 | 11 | [Customer accounts, follow-up and social selling](docs/modules/11-customer-followup.md) | Detailed |
-| 12 | Try-at-home kit | Optional; awaiting details |
-| 13 | Admin, staff roles, promotions and reports | Awaiting details |
+| 12 | [Try-at-home kit](docs/modules/12-try-at-home.md) | Optional; detailed; excluded from base demo |
+| 13 | [Admin, staff roles, promotions and reports](docs/modules/13-admin-reports.md) | Detailed |
 | 14 | Hosting, monitoring and support | Awaiting details |
 | 15 | Project delivery journey | Awaiting details |
 
