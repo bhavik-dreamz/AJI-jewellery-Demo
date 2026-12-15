@@ -18,7 +18,7 @@ Use original proposal/BRD numbering. Shared functionality must be estimated once
 | 6 | [Custom-order workflow](docs/modules/06-custom-orders.md) | Detailed |
 | 7 | [Inventory and staff workflow](docs/modules/07-inventory.md) | Detailed |
 | 8 | [Automatic metal-price feed and pricing](docs/modules/08-metal-pricing.md) | Detailed |
-| 9 | Supplier sync and ordering | Awaiting details |
+| 9 | [Supplier sync and ordering](docs/modules/09-supplier-sync.md) | Detailed |
 | 10 | Cart, checkout, payments and fulfilment | Awaiting details |
 | 11 | Customer follow-up and social selling | Awaiting details |
 | 12 | Try-at-home kit | Optional; awaiting details |
